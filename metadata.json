@@ -1,0 +1,10 @@
+{
+  "name": "Forge3D - Premium Interactive Gym",
+  "description": "A high-end 3D fitness platform with interactive workout plans, real-time progress tracking, and realistic physics-based 3D environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "3D Rendering",
+    "Physics Simulation",
+    "Interactive Workouts"
+  ]
+}
